@@ -46,4 +46,4 @@ Every effect reads and writes the `pixels[]` array of a `p5.Image` directly, wit
 
 ## Background
 
-Built for the Graphics Programming module of my BSc Computer Science (University of London).
+Built for the Graphics Programming module of my BSc Computer Science.
